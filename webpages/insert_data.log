@@ -1,0 +1,2571 @@
+Incoming data: Array
+(
+)
+
+Decoded data: Array
+(
+    [0] => Array
+        (
+            [row_number] => 1
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [1] => Array
+        (
+            [row_number] => 1
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [2] => Array
+        (
+            [row_number] => 1
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [3] => Array
+        (
+            [row_number] => 1
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [4] => Array
+        (
+            [row_number] => 1
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [5] => Array
+        (
+            [row_number] => 1
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [6] => Array
+        (
+            [row_number] => 1
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [7] => Array
+        (
+            [row_number] => 1
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [8] => Array
+        (
+            [row_number] => 2
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [9] => Array
+        (
+            [row_number] => 2
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [10] => Array
+        (
+            [row_number] => 2
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [11] => Array
+        (
+            [row_number] => 2
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [12] => Array
+        (
+            [row_number] => 2
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [13] => Array
+        (
+            [row_number] => 2
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [14] => Array
+        (
+            [row_number] => 2
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [15] => Array
+        (
+            [row_number] => 2
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [16] => Array
+        (
+            [row_number] => 3
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [17] => Array
+        (
+            [row_number] => 3
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [18] => Array
+        (
+            [row_number] => 3
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [19] => Array
+        (
+            [row_number] => 3
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [20] => Array
+        (
+            [row_number] => 3
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [21] => Array
+        (
+            [row_number] => 3
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [22] => Array
+        (
+            [row_number] => 3
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [23] => Array
+        (
+            [row_number] => 3
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [24] => Array
+        (
+            [row_number] => 4
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [25] => Array
+        (
+            [row_number] => 4
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [26] => Array
+        (
+            [row_number] => 4
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [27] => Array
+        (
+            [row_number] => 4
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [28] => Array
+        (
+            [row_number] => 4
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [29] => Array
+        (
+            [row_number] => 4
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [30] => Array
+        (
+            [row_number] => 4
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [31] => Array
+        (
+            [row_number] => 4
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [32] => Array
+        (
+            [row_number] => 5
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [33] => Array
+        (
+            [row_number] => 5
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [34] => Array
+        (
+            [row_number] => 5
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [35] => Array
+        (
+            [row_number] => 5
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [36] => Array
+        (
+            [row_number] => 5
+            [column_number] => 5
+            [status] => unfertile
+            [confidence] => 0.61739337444305
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [37] => Array
+        (
+            [row_number] => 5
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [38] => Array
+        (
+            [row_number] => 5
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [39] => Array
+        (
+            [row_number] => 5
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [40] => Array
+        (
+            [row_number] => 6
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [41] => Array
+        (
+            [row_number] => 6
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [42] => Array
+        (
+            [row_number] => 6
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [43] => Array
+        (
+            [row_number] => 6
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [44] => Array
+        (
+            [row_number] => 6
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [45] => Array
+        (
+            [row_number] => 6
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [46] => Array
+        (
+            [row_number] => 6
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [47] => Array
+        (
+            [row_number] => 6
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [48] => Array
+        (
+            [row_number] => 7
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [49] => Array
+        (
+            [row_number] => 7
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [50] => Array
+        (
+            [row_number] => 7
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [51] => Array
+        (
+            [row_number] => 7
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [52] => Array
+        (
+            [row_number] => 7
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [53] => Array
+        (
+            [row_number] => 7
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [54] => Array
+        (
+            [row_number] => 7
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [55] => Array
+        (
+            [row_number] => 7
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+)
+
+Connected successfully
+Incoming data: Array
+(
+)
+
+Decoded data: 
+Invalid data format: 
+Incoming data: Array
+(
+)
+
+Decoded data: Array
+(
+    [0] => Array
+        (
+            [row_number] => 1
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [1] => Array
+        (
+            [row_number] => 1
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [2] => Array
+        (
+            [row_number] => 1
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [3] => Array
+        (
+            [row_number] => 1
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [4] => Array
+        (
+            [row_number] => 1
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [5] => Array
+        (
+            [row_number] => 1
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [6] => Array
+        (
+            [row_number] => 1
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [7] => Array
+        (
+            [row_number] => 1
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [8] => Array
+        (
+            [row_number] => 2
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [9] => Array
+        (
+            [row_number] => 2
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [10] => Array
+        (
+            [row_number] => 2
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [11] => Array
+        (
+            [row_number] => 2
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [12] => Array
+        (
+            [row_number] => 2
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [13] => Array
+        (
+            [row_number] => 2
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [14] => Array
+        (
+            [row_number] => 2
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [15] => Array
+        (
+            [row_number] => 2
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [16] => Array
+        (
+            [row_number] => 3
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [17] => Array
+        (
+            [row_number] => 3
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [18] => Array
+        (
+            [row_number] => 3
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [19] => Array
+        (
+            [row_number] => 3
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [20] => Array
+        (
+            [row_number] => 3
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [21] => Array
+        (
+            [row_number] => 3
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [22] => Array
+        (
+            [row_number] => 3
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [23] => Array
+        (
+            [row_number] => 3
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [24] => Array
+        (
+            [row_number] => 4
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [25] => Array
+        (
+            [row_number] => 4
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [26] => Array
+        (
+            [row_number] => 4
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [27] => Array
+        (
+            [row_number] => 4
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [28] => Array
+        (
+            [row_number] => 4
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [29] => Array
+        (
+            [row_number] => 4
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [30] => Array
+        (
+            [row_number] => 4
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [31] => Array
+        (
+            [row_number] => 4
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [32] => Array
+        (
+            [row_number] => 5
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [33] => Array
+        (
+            [row_number] => 5
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [34] => Array
+        (
+            [row_number] => 5
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [35] => Array
+        (
+            [row_number] => 5
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [36] => Array
+        (
+            [row_number] => 5
+            [column_number] => 5
+            [status] => unfertile
+            [confidence] => 0.61739337444305
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [37] => Array
+        (
+            [row_number] => 5
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [38] => Array
+        (
+            [row_number] => 5
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [39] => Array
+        (
+            [row_number] => 5
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [40] => Array
+        (
+            [row_number] => 6
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [41] => Array
+        (
+            [row_number] => 6
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [42] => Array
+        (
+            [row_number] => 6
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [43] => Array
+        (
+            [row_number] => 6
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [44] => Array
+        (
+            [row_number] => 6
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [45] => Array
+        (
+            [row_number] => 6
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [46] => Array
+        (
+            [row_number] => 6
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [47] => Array
+        (
+            [row_number] => 6
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [48] => Array
+        (
+            [row_number] => 7
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [49] => Array
+        (
+            [row_number] => 7
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [50] => Array
+        (
+            [row_number] => 7
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [51] => Array
+        (
+            [row_number] => 7
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [52] => Array
+        (
+            [row_number] => 7
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [53] => Array
+        (
+            [row_number] => 7
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [54] => Array
+        (
+            [row_number] => 7
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [55] => Array
+        (
+            [row_number] => 7
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+)
+
+Connected successfully
+Incoming data: Array
+(
+)
+
+Decoded data: Array
+(
+    [0] => Array
+        (
+            [row_number] => 1
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [1] => Array
+        (
+            [row_number] => 1
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [2] => Array
+        (
+            [row_number] => 1
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [3] => Array
+        (
+            [row_number] => 1
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [4] => Array
+        (
+            [row_number] => 1
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [5] => Array
+        (
+            [row_number] => 1
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [6] => Array
+        (
+            [row_number] => 1
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [7] => Array
+        (
+            [row_number] => 1
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [8] => Array
+        (
+            [row_number] => 2
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [9] => Array
+        (
+            [row_number] => 2
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [10] => Array
+        (
+            [row_number] => 2
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [11] => Array
+        (
+            [row_number] => 2
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [12] => Array
+        (
+            [row_number] => 2
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [13] => Array
+        (
+            [row_number] => 2
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [14] => Array
+        (
+            [row_number] => 2
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [15] => Array
+        (
+            [row_number] => 2
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [16] => Array
+        (
+            [row_number] => 3
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [17] => Array
+        (
+            [row_number] => 3
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [18] => Array
+        (
+            [row_number] => 3
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [19] => Array
+        (
+            [row_number] => 3
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [20] => Array
+        (
+            [row_number] => 3
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [21] => Array
+        (
+            [row_number] => 3
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [22] => Array
+        (
+            [row_number] => 3
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [23] => Array
+        (
+            [row_number] => 3
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [24] => Array
+        (
+            [row_number] => 4
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [25] => Array
+        (
+            [row_number] => 4
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [26] => Array
+        (
+            [row_number] => 4
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [27] => Array
+        (
+            [row_number] => 4
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [28] => Array
+        (
+            [row_number] => 4
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [29] => Array
+        (
+            [row_number] => 4
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [30] => Array
+        (
+            [row_number] => 4
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [31] => Array
+        (
+            [row_number] => 4
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [32] => Array
+        (
+            [row_number] => 5
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [33] => Array
+        (
+            [row_number] => 5
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [34] => Array
+        (
+            [row_number] => 5
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [35] => Array
+        (
+            [row_number] => 5
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [36] => Array
+        (
+            [row_number] => 5
+            [column_number] => 5
+            [status] => unfertile
+            [confidence] => 0.61739337444305
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [37] => Array
+        (
+            [row_number] => 5
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [38] => Array
+        (
+            [row_number] => 5
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [39] => Array
+        (
+            [row_number] => 5
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [40] => Array
+        (
+            [row_number] => 6
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [41] => Array
+        (
+            [row_number] => 6
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [42] => Array
+        (
+            [row_number] => 6
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [43] => Array
+        (
+            [row_number] => 6
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [44] => Array
+        (
+            [row_number] => 6
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [45] => Array
+        (
+            [row_number] => 6
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [46] => Array
+        (
+            [row_number] => 6
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [47] => Array
+        (
+            [row_number] => 6
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [48] => Array
+        (
+            [row_number] => 7
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [49] => Array
+        (
+            [row_number] => 7
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [50] => Array
+        (
+            [row_number] => 7
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [51] => Array
+        (
+            [row_number] => 7
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [52] => Array
+        (
+            [row_number] => 7
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [53] => Array
+        (
+            [row_number] => 7
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [54] => Array
+        (
+            [row_number] => 7
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [55] => Array
+        (
+            [row_number] => 7
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+)
+
+Connected successfully
+Incoming data: Array
+(
+)
+
+Decoded data: Array
+(
+    [0] => Array
+        (
+            [row_number] => 1
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [1] => Array
+        (
+            [row_number] => 1
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [2] => Array
+        (
+            [row_number] => 1
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [3] => Array
+        (
+            [row_number] => 1
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [4] => Array
+        (
+            [row_number] => 1
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [5] => Array
+        (
+            [row_number] => 1
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [6] => Array
+        (
+            [row_number] => 1
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [7] => Array
+        (
+            [row_number] => 1
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [8] => Array
+        (
+            [row_number] => 2
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [9] => Array
+        (
+            [row_number] => 2
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [10] => Array
+        (
+            [row_number] => 2
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [11] => Array
+        (
+            [row_number] => 2
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [12] => Array
+        (
+            [row_number] => 2
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [13] => Array
+        (
+            [row_number] => 2
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [14] => Array
+        (
+            [row_number] => 2
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [15] => Array
+        (
+            [row_number] => 2
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [16] => Array
+        (
+            [row_number] => 3
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [17] => Array
+        (
+            [row_number] => 3
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [18] => Array
+        (
+            [row_number] => 3
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [19] => Array
+        (
+            [row_number] => 3
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [20] => Array
+        (
+            [row_number] => 3
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [21] => Array
+        (
+            [row_number] => 3
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [22] => Array
+        (
+            [row_number] => 3
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [23] => Array
+        (
+            [row_number] => 3
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [24] => Array
+        (
+            [row_number] => 4
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [25] => Array
+        (
+            [row_number] => 4
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [26] => Array
+        (
+            [row_number] => 4
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [27] => Array
+        (
+            [row_number] => 4
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [28] => Array
+        (
+            [row_number] => 4
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [29] => Array
+        (
+            [row_number] => 4
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [30] => Array
+        (
+            [row_number] => 4
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [31] => Array
+        (
+            [row_number] => 4
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [32] => Array
+        (
+            [row_number] => 5
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [33] => Array
+        (
+            [row_number] => 5
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [34] => Array
+        (
+            [row_number] => 5
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [35] => Array
+        (
+            [row_number] => 5
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [36] => Array
+        (
+            [row_number] => 5
+            [column_number] => 5
+            [status] => unfertile
+            [confidence] => 0.61739337444305
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [37] => Array
+        (
+            [row_number] => 5
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [38] => Array
+        (
+            [row_number] => 5
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [39] => Array
+        (
+            [row_number] => 5
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [40] => Array
+        (
+            [row_number] => 6
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [41] => Array
+        (
+            [row_number] => 6
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [42] => Array
+        (
+            [row_number] => 6
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [43] => Array
+        (
+            [row_number] => 6
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [44] => Array
+        (
+            [row_number] => 6
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [45] => Array
+        (
+            [row_number] => 6
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [46] => Array
+        (
+            [row_number] => 6
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [47] => Array
+        (
+            [row_number] => 6
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [48] => Array
+        (
+            [row_number] => 7
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [49] => Array
+        (
+            [row_number] => 7
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [50] => Array
+        (
+            [row_number] => 7
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [51] => Array
+        (
+            [row_number] => 7
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [52] => Array
+        (
+            [row_number] => 7
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [53] => Array
+        (
+            [row_number] => 7
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [54] => Array
+        (
+            [row_number] => 7
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [55] => Array
+        (
+            [row_number] => 7
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+)
+
+Connected successfully
+Incoming data: Array
+(
+)
+
+Decoded data: Array
+(
+    [0] => Array
+        (
+            [row_number] => 1
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [1] => Array
+        (
+            [row_number] => 1
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [2] => Array
+        (
+            [row_number] => 1
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [3] => Array
+        (
+            [row_number] => 1
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [4] => Array
+        (
+            [row_number] => 1
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [5] => Array
+        (
+            [row_number] => 1
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [6] => Array
+        (
+            [row_number] => 1
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [7] => Array
+        (
+            [row_number] => 1
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [8] => Array
+        (
+            [row_number] => 2
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [9] => Array
+        (
+            [row_number] => 2
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [10] => Array
+        (
+            [row_number] => 2
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [11] => Array
+        (
+            [row_number] => 2
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [12] => Array
+        (
+            [row_number] => 2
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [13] => Array
+        (
+            [row_number] => 2
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [14] => Array
+        (
+            [row_number] => 2
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [15] => Array
+        (
+            [row_number] => 2
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [16] => Array
+        (
+            [row_number] => 3
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [17] => Array
+        (
+            [row_number] => 3
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [18] => Array
+        (
+            [row_number] => 3
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [19] => Array
+        (
+            [row_number] => 3
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [20] => Array
+        (
+            [row_number] => 3
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [21] => Array
+        (
+            [row_number] => 3
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [22] => Array
+        (
+            [row_number] => 3
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [23] => Array
+        (
+            [row_number] => 3
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [24] => Array
+        (
+            [row_number] => 4
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [25] => Array
+        (
+            [row_number] => 4
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [26] => Array
+        (
+            [row_number] => 4
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [27] => Array
+        (
+            [row_number] => 4
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [28] => Array
+        (
+            [row_number] => 4
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [29] => Array
+        (
+            [row_number] => 4
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [30] => Array
+        (
+            [row_number] => 4
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [31] => Array
+        (
+            [row_number] => 4
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [32] => Array
+        (
+            [row_number] => 5
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [33] => Array
+        (
+            [row_number] => 5
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [34] => Array
+        (
+            [row_number] => 5
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [35] => Array
+        (
+            [row_number] => 5
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [36] => Array
+        (
+            [row_number] => 5
+            [column_number] => 5
+            [status] => unfertile
+            [confidence] => 0.61739337444305
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [37] => Array
+        (
+            [row_number] => 5
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [38] => Array
+        (
+            [row_number] => 5
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [39] => Array
+        (
+            [row_number] => 5
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [40] => Array
+        (
+            [row_number] => 6
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [41] => Array
+        (
+            [row_number] => 6
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [42] => Array
+        (
+            [row_number] => 6
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [43] => Array
+        (
+            [row_number] => 6
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [44] => Array
+        (
+            [row_number] => 6
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [45] => Array
+        (
+            [row_number] => 6
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [46] => Array
+        (
+            [row_number] => 6
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [47] => Array
+        (
+            [row_number] => 6
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [48] => Array
+        (
+            [row_number] => 7
+            [column_number] => 1
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [49] => Array
+        (
+            [row_number] => 7
+            [column_number] => 2
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [50] => Array
+        (
+            [row_number] => 7
+            [column_number] => 3
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [51] => Array
+        (
+            [row_number] => 7
+            [column_number] => 4
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [52] => Array
+        (
+            [row_number] => 7
+            [column_number] => 5
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [53] => Array
+        (
+            [row_number] => 7
+            [column_number] => 6
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [54] => Array
+        (
+            [row_number] => 7
+            [column_number] => 7
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+    [55] => Array
+        (
+            [row_number] => 7
+            [column_number] => 8
+            [status] => no eggs detected
+            [confidence] => 0
+            [detection_date] => 2024-11-11 17:58:07
+        )
+
+)
+
+Connected successfully
